@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix TopoAset — Perencana Topologi \u0026 Inventaris Pelanggan",
+  "description": "Aplikasi terpadu untuk merencanakan topologi jaringan FTTH/RT-RW Net dan mencatat inventaris perangkat yang terpasang di pelanggan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
